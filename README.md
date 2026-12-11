@@ -1,5 +1,7 @@
 # Syntengro Vision: Client Lead Pipeline
 
+![Microsoft Forms](https://img.shields.io/badge/Microsoft%20Forms-008272?style=flat-square) ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white) ![SharePoint Online](https://img.shields.io/badge/SharePoint%20Online-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white) ![Microsoft Teams](https://img.shields.io/badge/Microsoft%20Teams-6264A7?style=flat-square&logo=microsoftteams&logoColor=white)
+
 **Synthesis | Integrity | Vision**
 
 ## Overview
@@ -53,6 +55,6 @@ Business name, contact name, business email, phone number, business need, primar
 ## About
 
 **Alejandro (Alex) Cortez**, Founder & Chief Solutions Architect, Syntengro Vision
-San Diego, CA · 714-290-9101 · [syntengrovision.com](https://syntengrovision.com)
+San Diego, CA · [syntengrovision.com](https://syntengrovision.com)
 
 *Syntengro Vision: synthesizing integrity into the future of operations.*
